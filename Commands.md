@@ -2,6 +2,7 @@
 * `<>` _Required_
 * `[]` _Optional_
 * `<]` _Required/Optional depending on prior argument provided_
+* In most cases, the order you enter the command arguments isn't important.
 
 ## Access
 #### Description
