@@ -218,4 +218,109 @@ Changes the display name of the horse you have selected. This does not update th
 #### Arguments
 * `<name>` _The new name you want the horse to have. Supports colors with '&'.
 
+## Notification
+#### Description
+Displays all the notifications you have or clears them.
+#### Usage
+`/horses notification <clear|page]`
+#### Alias
+`notif, notifications`
+#### Arguments
+* `<clear|page]` _Clears all your notifications or selects the page of notifications to be viewed._
 
+## Player
+#### Description
+Displays information about a player. Don't specify a player to view information about yourself.
+#### Usage
+`/horses player [u:player] [page|option] [modifier] [value]`
+#### Alias
+`p`
+#### Arguments
+* `[u:player]` _The player who you wish to show information about._
+* `[page|option]` _Gets the page of information to be viewed, or the option to be modified._
+* `[modifier]` _Gets the modifier to be changed if an option was specified on the previous argument._
+* `[value]` _The value to be changed if an option was specified in the previous argument._
+#### Options
+* `get` _Gets a value about the player._
+* `set` _Sets a value about the player._
+* `rankup` _Ranks the player up._
+* `rankdown` _Ranks the player down._
+#### Modifiers
+* `leveltier` _Changes the LevelTier of the player._
+#### Values
+* `leveltier`
+   * Default values: `newcomer, stablehand, trainee, advanced, master, champion, instructor`
+
+## Register
+#### Description
+Registers the horse you have selected with the name you specify. If your horse has already been registered, it will update any changes made to your horse. Your horse must be registered in order to breed!
+#### Usage
+`/horses register <name|update>`
+#### Arguments
+* `<name|update>` _The name you wish to register the horse with, or update the existing entry with (128 maximum character limit) OR update the existing registry entry with the latest information of the horse._
+
+## Registry
+#### Description
+Accesses the horse registry. Search for a registered horse via its registered name.
+#### Usage
+`/horses registry <search|recover> <name|uuid>`
+#### Arguments
+* `<search|recover>` _Searches the registry for a horse OR recovers a deceased horse from the registry._
+* `<name|uuid>` _The name/id of the horse you wish to search for/recover._
+
+## Release
+#### Description
+Releases the horse you have selected. You must run the command again to confirm your decision.
+#### Usage
+`/horses release`
+
+## Reload
+#### Description
+Reloads the plugin without reloading the server.
+#### Usage
+`/horses reload`
+
+## Select
+#### Description
+Select the horse you riding, or select a horse by its barnname, or select another player's horse if you have access to it.
+#### Usage
+`/horses select [u:player] [barnname]`
+#### Alias
+`s, sel`
+#### Arguments
+* `[u:player]` _Specify a player if you want to select another player's horse._
+* `[barnname]` _Specify the barnname of the horse you want to select._
+
+## SetHome
+#### Description
+Sets a home for your horse.
+#### Usage
+`/horses sethome [h:<stall|pasture>]`
+#### Arguments
+* `[h:<stall|pasture>]` _Specify which home to set. If this is left empty, then it will default to the Stall home._
+
+## Teleport
+#### Description
+Teleports your horse to you, or you to your selected horse. Can also teleport all your horses to you. If you teleport all and specify a group, it will teleport all the horses in that group to you.
+#### Usage
+`/horses teleport <to|here|(all [g:group])>`
+#### Alias
+`tp`
+#### Arguments
+* `<to|here|(all [g:group])>` _Specify whether to teleport the horse you have selected to you, or you to the horse you have selected OR teleport all your horses, or all your horses within a specific group._
+
+## Transfer
+#### Description
+Transfer your selected horse to a player. Accept or deny any pending transfers you have.
+#### Usage
+`/horses transfer <u:player|accept|deny|cancel|list> [id|page]`
+#### Arguments
+* `<u:player|accept|deny|cancel|list>` _Transfer the horse you have selected to a player, accept/deny any transfer requests players have offered you, view transfer requests or cancel transfer requests you have offered other players._
+
+## Version
+#### Description
+Gets the version of the plugin that is currently being run.
+#### Usage
+`/horses version`
+#### Alias
+`v`
