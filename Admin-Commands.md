@@ -1,3 +1,9 @@
+#### Syntax
+* `<>` _Required_
+* `[]` _Optional_
+* `<]` _Required/Optional depending on prior argument provided_
+* In most cases, the order you enter the command arguments isn't important.
+
 ## Modify
 #### Description
 Modifies several aspects of the horse you have selected.
