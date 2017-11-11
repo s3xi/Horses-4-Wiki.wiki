@@ -45,10 +45,10 @@ Modifies several aspects of the horse you have selected.
    * 0 - 100, `u:player` to specify the player.
 * `shoe` _`get`/`set` the shoe of the horse._
    * `general, fullered_front, rim, slider, sliderette, egg_bar, patent_bar, toe_grab, aluminium_race_plate, comfort_fit, aluminium, heart_bar, concave, steel`
-* `parent` _`set` the parent of the horse to another horse on your list via it's barnname.
+* `parent` _`set` the parent of the horse to another horse on your list via it's barnname._
 * `height` _`get`/`set` the height of the horse._
    * Setting the height also adjusts the weight accordingly.
-* `tag` _`add` tags to the horse.
+* `tag` _`add` tags to the horse._
    * `first_horse, public, registered, rescue, original, legendary`
 * `traits` _`get`/`set` traits of the horse._
    * `[trait 1] [trait 2] [trait 3]`, Use tab auto-complete to set the traits.
@@ -57,5 +57,5 @@ Modifies several aspects of the horse you have selected.
    * Use tab auto-complete to add a form.
 * `pregnancy` _`get`/`set` modifiers of the horse's pregnancy._
    * `complicated, miscarriage, now, stillborn, twins`
-* `tier` _`get`/`set` the tier of the horse.
+* `tier` _`get`/`set` the tier of the horse._
    * This only applies to horses that have the `original` tag. 
