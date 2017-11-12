@@ -41,6 +41,8 @@ Modifies several aspects of the horse you have selected.
    * `true, false`
 * `age` _`get`/`set` the age of the horse._
    * Age is in years.
+* `agelock` _`get`/`set` whether the horse is age locked._
+   * `true, false`
 * `fertility` _`get`/`set` the fertility of the horse._
    * 0 - 100.
 * `level` _`get`/`set` the level of the horse._
