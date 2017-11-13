@@ -114,16 +114,6 @@ Add, Remove or View members added to all of your horses or specific groups.
 * `<p:player|g:group]` _Specify the player to add/remove OR specify the group to view when viewing list._
 * `[g:group(s)]` _Specify what group(s) the player should be added/removed to/from._
 
-## Group
-#### Description
-Changes the group of the horse you have selected, or clears the group if no group is specified.
-#### Usage
-`/horses group <group>`
-#### Alias
-`g`
-#### Arguments
-* `<group>` _The group you want to set the horse in._
-
 ## Help
 #### Description
 Displays all the commands the player has access to, with basic information on how to use them.
@@ -143,6 +133,16 @@ Sends the horse you have selected home. Can also send all of your horses home. I
 * `[all]` _Specify if you want to send all of your horses home by adding 'all' to the arguments._
 * `[h:<stall|pasture>]` _Specify whether to send them to the 'stall' home or 'pasture' home. Stall is the default option. If a horse does not a set home at the specified home, it will not be moved._
 * `[g:group]` _If specified, only horses within the specified group will be moved._
+
+## Identifier
+#### Description
+Set or remove your horses group or prefix. Once a prefix has been set, it cannot be removed/changed.
+#### Usage
+`/horses identifier <group|prefix> <set|remove> [value]`
+#### Arguments
+* `<group|prefix>` _Specify whether you want to modify the `group` or `prefix`._
+* `<set|remove>` _Specify whether you want to `set`/`remove` the value._
+* `[value]` _The value you want to set the `group`/`prefix` to._
 
 ## Info
 #### Description
