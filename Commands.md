@@ -177,7 +177,7 @@ Gets a history of the selected horse's lineage. Retrieves up to 'great' relative
 #### Description
 Lists the horses you or another player owns. If any sorting arguments are defined, then the list will be sorted based on those arguments.
 #### Usage
-`/horses list [page] [u:player] [g:group] [s:<injured|ill|invulnerable|original|pregnant>] [d:discipline]`
+`/horses list [page] [u:player] [g:group] [s:<injured|ill|invulnerable|original|pregnant>] [d:discipline] [p:prefix]`
 #### Alias
 `l`
 #### Arguments
@@ -185,6 +185,7 @@ Lists the horses you or another player owns. If any sorting arguments are define
 * `[u:player]` _If specified, the player who's list you want to view._
 * `[s:<injured|ill|invulnerable|original|pregnant>]` _The type of sorting you wish to be applied to the list._
 * `[d:discipline]` _The discipline sorting you wish to be applied to the list._
+* `[p:prefix]` _The prefix sorting you wish to be applied to the list._
 
 ## Lunge
 #### Description
