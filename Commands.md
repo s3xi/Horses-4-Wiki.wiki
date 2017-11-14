@@ -248,10 +248,10 @@ Displays information about a player. Don't specify a player to view information 
 * `rankup` _Ranks the player up._
 * `rankdown` _Ranks the player down._
 #### Modifiers
-* `leveltier` _Changes the LevelTier of the player._
+* `group` _Changes the LevelTier (Group) of the player._
 #### Values
-* `leveltier`
-   * Default values: `newcomer, stablehand, trainee, advanced, master, champion, instructor`
+* `group`
+   * Default values: `newcomer, stablehand, trainee, advanced, master, champion, instructor, elite`
 
 ## Register
 #### Description
