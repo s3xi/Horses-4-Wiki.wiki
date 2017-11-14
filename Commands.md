@@ -195,7 +195,7 @@ Lunges the horse you have leashed.
 
 ## Market
 #### Description
-Access the Item and Horse market. Players are able to purchase food and tack for their horses via the Item market, and can place bids/buy horses/manage their offers on the Horse market.
+Access the Item and Horse market. Players are able to purchase supplies for their horses via the Item market, and can place bids/buy horses/manage their offers on the Horse market.
 #### Usage
 `/horses market`
 
