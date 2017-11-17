@@ -1,3 +1,5 @@
+## Food & Water
+Your horse need food and water to live, without it, it will die. When in a stall, make sure your horse has line of sight to **`hay bales`** and a **`water source`**, such as a **`cauldron`** or a **`water block`**. When in a pasture, the horse will obtain all its required resources from the pasture (Assuming the pasture is made with **`grass blocks`**).
 
 ## Grooming
 Grooming a horse is great for making your horse feel happy. To groom your horse, you use the following items 
