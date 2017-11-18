@@ -1,5 +1,5 @@
 ## Breeding
-**`Breeding`** is drastically different than in vanilla minecraft. Once you have unlocked the right rank, you will gain the ability to breed horses. To breed two horses, you first need to ensure both horses are registered ([Register Command](https://github.com/s3xi/Horses-4-Wiki/wiki/Commands#register)) then you must find a **`stallion`** and a **`mare`** (Make sure the mare is in heat, you can find out with the [Info Command](https://github.com/s3xi/Horses-4-Wiki/wiki/Commands#info)). Leash the stallion will mount the mare and hopefully, impregnate her, however, this isn't always the case and depends on both horses **`fertility`** and **`happiness`**.
+**`Breeding`** is drastically different compared to vanilla minecraft. Once you have unlocked the Advanced rank, you will gain the ability to breed horses. To breed two horses, you first need to ensure both horses are registered ([Register Command](https://github.com/s3xi/Horses-4-Wiki/wiki/Commands#register)) then you must find a **`stallion`** and a **`mare`** (Make sure the mare is in heat, you can find out with the [Info Command](https://github.com/s3xi/Horses-4-Wiki/wiki/Commands#info)). Leash the stallion will mount the mare and hopefully impregnate her, however, this isn't always the case and depends on both horses' **`fertility`** and **`happiness`**.
 
 ### Breeding Risks
 As fun as breeding may sound, it's not without its risks.
@@ -14,7 +14,7 @@ To make sure the pregnancy is healthy, it is a good idea to get a **`veterinary 
 
 
 ## Food & Water
-Your horse need food and water to live, without it, it will die. When in a stall, make sure your horse has line of sight to **`hay bales`** and a **`water source`**, such as a **`cauldron`** or a **`water block`**. When in a pasture, the horse will obtain all its required resources from the pasture (Assuming the pasture is made with **`grass blocks`**).
+Your horse needs food and water to live, and without it, it will die. When in a stall, make sure your horse has line of sight to **`hay bales`** and a **`water source`**, such as a **`cauldron`** or a **`water block`**. When in a pasture, the horse will obtain all its required resources from the pasture (Assuming the pasture is made with **`grass blocks`**).
 
 ## Grooming
 Grooming a horse is great for making your horse feel happy. To groom your horse, you use the following items 
