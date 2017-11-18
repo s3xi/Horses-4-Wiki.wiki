@@ -4,11 +4,11 @@
 ### Breeding Risks
 As fun as breeding may sound, it's not without its risks.
 #### Complications
-_TODO_
+Unfortunately, post-foaling complications are one of the obvious risks of horse breeding. After carrying a baby for approximately five days, there is a small chance that the mare's life may been threatened by a difficult birth. Although this is unpreventable, it is important that we provide a safe, loving environment for our horses.
 #### Miscarriages
-_TODO_
+It is not uncommon for horses to experience natural abortions. While regular miscarriages occur by chance, if your horse is carrying an illness or disease, the chance may increase, meaning that keeping our horses healthy should be a main priority.
 #### Still Borns
-_TODO_
+Horse breeding can be a wonderful thing, and more often than not results in a healthy foal. However, from time to time, our mares may deliver the odd still-born foal. Despite this being a slight disappointment, there's always the next breeding season to look forward to.
 
 To make sure the pregnancy is healthy, it is a good idea to get a **`veterinary nurse`** to examine ([Examine Command](https://github.com/s3xi/Horses-4-Wiki/wiki/Commands#examine)) the horse.
 
