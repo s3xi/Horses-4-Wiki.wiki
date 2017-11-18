@@ -1,1 +1,1 @@
-# [Home](https://github.com/s3xi/Horses-4-Wiki/wiki)
+## [Home](https://github.com/s3xi/Horses-4-Wiki/wiki)
