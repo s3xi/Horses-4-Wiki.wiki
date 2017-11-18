@@ -7,7 +7,7 @@ As fun as breeding may sound, it's not without its risks.
 _TODO_
 #### Miscarriages
 _TODO_
-#### Still Born
+#### Still Borns
 _TODO_
 
 To make sure the pregnancy is healthy, it is a good idea to get a **`veterinary nurse`** to examine ([Examine Command](https://github.com/s3xi/Horses-4-Wiki/wiki/Commands#examine)) the horse.
