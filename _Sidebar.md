@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/s3xi/Horses-4-Wiki/master/icon48.png?token=AgABGvsc8ARUkj7VU2ZnIllkBLpW5vmtks5aEJtwwA%3D%3D)
+# [Home](https://github.com/s3xi/Horses-4-Wiki/wiki)
