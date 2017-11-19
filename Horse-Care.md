@@ -23,3 +23,9 @@ Grooming your horse is also a source of experience!
 
 ## Illness, Injuries & Vaccines
 **`Illnesses`** and **`Injuries`** are a very serious issue among horses. Proper care for your horses will ensure they get the best chance they can of not having **`illnesses`** or getting **`injured`**. Having clean stalls and properly **`vaccinated`** horses will go a long way in helping your horse live a healthy life!
+
+## Relationship
+Having a good relationship with your horse is always a good thing. Having a good relationship is going to decrease the chances of your horse misbehaving while riding, a long with some other benefits.
+### Benefits
+#### Bareback
+Once your horse has reached **`Level 20`** and you have a **`Relationship of 20`** with your horse, you will be able to ride it bareback.
