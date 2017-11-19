@@ -89,21 +89,6 @@ Opens yours or another player's DNA Ender Freezer. (Similar to an ender chest).
 #### Arguments
 * `[p:player]` _The IGN of the player who's DNA Ender Freezer you wish to access.
 
-## Examine
-#### Description
-Examines different aspects of the horse you have selected. Once completed, a book gets added to the player's inventory containing the examination results.
-#### Usage
-`/horses examine <check-up|genotype|injury|illness|pregnancy>`
-#### Alias
-`ex`
-#### Arguments
-* `<check-up|genotype|injury|illness|pregnancy>` _The type of examination you wish to perform.
-   * `check-up` _A general check-up._
-   * `genotype` _Examines the horse's genetics to get the genotype of it's coat._
-   * `injury` _Identifies any unknown injuries the horse may have._
-   * `illness` _Identifies any unknown illnesses the horse may have._
-   * `pregnancy` _Examines the overall health of the pregnancy, and the expected coat of the foal(s)._
-
 ## Global
 #### Description
 Add, Remove or View members added to all of your horses or specific groups.
@@ -148,11 +133,11 @@ Set or remove your horses group or prefix. Once a prefix has been set, it cannot
 #### Description
 Displays information about the horse you have selected. Displays specific information if a category is provided.
 #### Usage
-`/horses info [page] [c:category]`
+`/horses info <evaluation|page] [c:category]`
 #### Alias
 `i`
 #### Arguments
-* `[page]` _The page of information to be viewed._
+* `<evaluation|page]` _Either get an evaluation of the horse, or specify page of information to be viewed._
 * `[c:category]` _The category of information to be viewed. If no category is specified, then all information will be viewed._
 #### Categories
 * `basic` _Basic information about the selected horse._
@@ -326,3 +311,21 @@ Gets the version of the plugin that is currently being run.
 `/horses version`
 #### Alias
 `v`
+
+## Vet
+#### Description
+Allows various veterinary practices to be performed on the selected horse.
+#### Usage
+`/horses vet <examine|pregnancy> <value>`
+#### Arguments
+* `<examine|pregnancy>` _Whether you want to examine the horse, or perform veterinary options about pregnancy._
+* `<value>` _The value you want to examine/modify._
+#### Values
+##### Examine
+* `general` _A general check-up._
+* `genetics` _Examines the horse's genetics to get the genotype of it's coat._
+* `injury` _Identifies any unknown injuries the horse may have._
+* `illness` _Identifies any unknown illnesses the horse may have._
+* `pregnancy` _Examines the overall health of the pregnancy, and the expected coat of the foal(s)._
+##### Pregnancy
+* `abort` _Aborts the pregnancy if the horse is pregnant._
