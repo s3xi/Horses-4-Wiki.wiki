@@ -229,11 +229,13 @@ Displays information about a player. Don't specify a player to view information 
 * `[modifier]` _Gets the modifier to be changed if an option was specified on the previous argument._
 * `[value]` _The value to be changed if an option was specified in the previous argument._
 #### Options
+* `add` _Adds a value about the player._
 * `get` _Gets a value about the player._
 * `set` _Sets a value about the player._
 * `rankup` _Ranks the player up._
 * `rankdown` _Ranks the player down._
 #### Modifiers
+* `experience` _Changes the experience of the player._
 * `group` _Changes the LevelTier (Group) of the player._
 #### Values
 * `group`
