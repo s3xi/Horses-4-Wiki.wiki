@@ -28,4 +28,4 @@ Grooming your horse is also a source of experience!
 Having a good relationship with your horse is always a good thing. Having a good relationship is going to decrease the chances of your horse misbehaving while riding, a long with some other benefits. Remember to keep interacting with your horse though, or your relationship will drop pretty quickly.
 ### Benefits
 #### Bareback
-Once your horse has reached **`Level 20`** and you have a **`Relationship of 20`** with your horse, you will be able to ride it bareback.
+Once your horse has reached **`Level 20`** and you have a **`Relationship of 35`** with your horse, you will be able to ride it bareback.
