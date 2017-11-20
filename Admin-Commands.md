@@ -1,3 +1,4 @@
+**\* Please note that the Admin Commands will only be available to staff members**
 #### Syntax
 * `<>` _Required_
 * `[]` _Optional_
