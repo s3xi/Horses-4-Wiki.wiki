@@ -319,10 +319,10 @@ Gets the version of the plugin that is currently being run.
 #### Description
 Allows various veterinary practices to be performed on the selected horse.
 #### Usage
-`/horses vet <examine|pregnancy> <value>`
+`/horses vet <euthanize|examine|pregnancy> [value]`
 #### Arguments
-* `<examine|pregnancy>` _Whether you want to examine the horse, or perform veterinary options about pregnancy._
-* `<value>` _The value you want to examine/modify._
+* `<euthanize|examine|pregnancy>` _Whether you want to euthanize (requires confirmation) the horse, examine the horse, or perform veterinary options about pregnancy._
+* `[value]` _The value you want to examine/modify._
 #### Values
 ##### Examine
 * `general` _A general check-up._
