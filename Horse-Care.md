@@ -29,3 +29,11 @@ Having a good relationship with your horse is always a good thing. Having a good
 ### Benefits
 #### Bareback
 Once your horse has reached **`Level 20`** and you have a **`Relationship of 35`** with your horse, you will be able to ride it bareback.
+
+#### Call
+Once you have a **`Relationship of 15`** with your horse, you will be able to call it using the [Action Command][action]. This will make the horse come to you if it can hear you.
+
+#### Follow
+Once you have a **`Relationship of 25`** with your horse, you will be able to call it and have it follow you using the [Action Command][action]. 
+
+[action]: https://github.com/s3xi/Horses-4-Wiki/wiki/Commands#action
