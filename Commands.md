@@ -23,7 +23,8 @@ This makes the horse you have selected perform a specific action.
 * `bow` _Makes the horse bow its head._
 * `rear` _Makes the horse rear._
 * `open_mouth` _Makes the horse open its mouth._
-* `follow` _Makes the horse follow you to your right._
+* `call` _Makes the horse come to you, if you and the horse share a good relationship._
+* `follow` _Makes the horse follow you to your right, if you and the horse share a good relationship._
 
 ## Addons
 #### Description
