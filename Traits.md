@@ -40,4 +40,4 @@ Positive traits benefit the horse, making it less likely to misbehave.
 #### Neutral
 Neutral traits don't have a positive affect or a negative affect.
 #### Negative
-Negative traits make your horse misbehave, causing it to perform undesirable actions. See [Attitudes](https://github.com/s3xi/Horses-4-Wiki/wiki/Riding-Styles-&-Interactions/Attitudes)
+Negative traits make your horse misbehave, causing it to perform undesirable actions. See [Attitudes](https://github.com/s3xi/Horses-4-Wiki/wiki/Riding-Styles-&-Interactions#attitudes).
