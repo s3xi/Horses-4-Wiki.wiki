@@ -4,10 +4,10 @@ Consumables (Food) are used to feed your horse, however do note that consumables
 ## Grooming Tools
 See [Grooming](https://github.com/s3xi/Horses-4-Wiki/wiki/Horse-Care#grooming) on how to use grooming tools.
 
-## Medical
+## Medicals
 
 
-## Medicine
+## Medicines
 
 
 ## Shoes
@@ -52,5 +52,5 @@ All tack types are compatible with all disciplines.
 |Racing Blinkers|Flat Racing (Short), Flat Racing (Long), Racing Blinkers|
 |Surcingle ||
 
-## Vaccine
+## Vaccines
 It is important to make sure you keep your horse up to date with vaccines. Certain vaccines will require a `veterinary nurse` or `veterinary surgeon` to apply them, while others can be applied by the owner of the horse.
