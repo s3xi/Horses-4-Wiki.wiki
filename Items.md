@@ -1,5 +1,5 @@
 ## Consumables
-Consumables (Food) are used to feed your horse, however do note that consumables **`expire`** and cannot be used after the expiry date. You can obtain food via the [Market Command](https://github.com/s3xi/Horse-4-Wiki/wiki/Commands#market).
+Consumables (Food) are used to feed your horse, however do note that consumables **`expire`** and cannot be used after the expiry date. You can obtain food via the [Market Command](https://github.com/s3xi/Horses-4-Wiki/wiki/Commands#market).
 
 ## Grooming Tools
 
