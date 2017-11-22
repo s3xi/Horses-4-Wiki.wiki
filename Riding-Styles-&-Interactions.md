@@ -5,6 +5,8 @@ The chance of your horse misbehaving can be greatly reduced through training and
 Your horse may rear while being ridden. This can be caused by the horse refusing a jump, or just from the horse being spooked, or by having a negative **`trait`**.
 #### Bolting
 If your horse gets spooked while being ridden, there is a very high chance it will rear you off before bolting in a random direction, usually uncontrollably.
+#### Refusal
+Your horse may refuse a jump if it has a trait which is easily spooked, this will cause your horse to buck you off.
 #### Aggressive
 If your horse has an **`aggressive`** trait, or is **`in heat`** you will want to keep it away from other horses, as it may attack them, leaving them with kick wounds or bites.
 
