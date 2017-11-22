@@ -1,5 +1,5 @@
 ## Consumables
-
+Consumables (Food) are used to feed your horse, however do note that consumables **`expire`** and cannot be used after the expiry date.
 
 ## Grooming Tools
 
