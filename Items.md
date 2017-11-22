@@ -53,4 +53,4 @@ All tack types are compatible with all disciplines.
 |Surcingle ||
 
 ## Vaccine
-It is important to make sure you keep your horse up to date with vaccines.
+It is important to make sure you keep your horse up to date with vaccines. Certain vaccines will require a `veterinary nurse` or `veterinary surgeon` to apply them, while others can be applied by the owner of the horse.
