@@ -114,9 +114,9 @@ Displays all the commands the player has access to, with basic information on ho
 #### Description
 Sends the horse you have selected home. Can also send all of your horses home. If you send all home and specify a group, it will send home all the horses in that group.
 #### Usage
-`/horses home [all] [h:<stall|pasture>] [g:group]`
+`/horses home [all|check] [h:<stall|pasture>] [g:group]`
 #### Arguments
-* `[all]` _Specify if you want to send all of your horses home by adding 'all' to the arguments._
+* `[all|check]` _`all`: Specify if you want to send all of your horses home by adding 'all' to the arguments. `check`: Checks the location you are standing at for suitability to be a home._
 * `[h:<stall|pasture>]` _Specify whether to send them to the 'stall' home or 'pasture' home. Stall is the default option. If a horse does not a set home at the specified home, it will not be moved._
 * `[g:group]` _If specified, only horses within the specified group will be moved._
 
