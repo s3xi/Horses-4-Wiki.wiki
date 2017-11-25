@@ -1,7 +1,7 @@
 ## Illnesses
 
 |Illness|Attribute|Value|
-|---|-------|-------|
+|---|---------------------|-------|
 ||||
 |**Abscess**|Cause(s)|Poor living condition|
 ||Deadly|No|
