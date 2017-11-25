@@ -1,5 +1,4 @@
 ## Illnesses
-
 ### Abscess
 * **Cause(s):** Poor living condition  
 * **Deadly:** No  
@@ -244,5 +243,124 @@
 * **Children:**  
 
 ## Injuries
+### Cut
+* **Cause(s):** General  
+* **Rideable:** Yes  
+* **Rideable after healing:** Yes  
+* **Cure:** `Bandage x4`  
+* **Children:**  
+***
+### Wound
+* **Cause(s):** General  
+* **Rideable:** Yes  
+* **Rideable after healing:** Yes  
+* **Cure:** `Bandage x4`  
+* **Children:**  
+***
+### General Fracture
+* **Cause(s):** General  
+* **Rideable:** No  
+* **Rideable after healing:** Yes  
+* **Cure:** `Scalpel x2 -> Bandage x3`  
+* **Children:** Swelling, Inflammation  
+***
+### Soft Tissue Injury
+* **Cause(s):** Riding  
+* **Rideable:** No  
+* **Rideable after healing:** Yes  
+* **Cure:** `Bandage x3`  
+* **Children:** Swelling, Inflammation  
+***
+### Swelling
+* **Cause(s):** Result of other injuries  
+* **Rideable:** Yes  
+* **Rideable after healing:** Yes  
+* **Cure:**  
+* **Children:**  
+***
+### Sore Shins
+* **Cause(s):** Riding  
+* **Rideable:** No  
+* **Rideable after healing:** Yes  
+* **Cure:** `Banamine x2 -> Phenylbutazone x2`  
+* **Children:**  
+***
+### Bone Chip
+* **Cause(s):** General  
+* **Rideable:** No  
+* **Rideable after healing:** Yes  
+* **Cure:** `Bandage x3`  
+* **Children:** Swelling, Inflammation  
+***
+### Quarter Crack
+* **Cause(s):** General  
+* **Rideable:** No  
+* **Rideable after healing:** Yes  
+* **Cure:** `Bandage x3`  
+* **Children:**  
+***
+### Torn Tendon
+* **Cause(s):** Riding  
+* **Rideable:** No  
+* **Rideable after healing:** Yes  
+* **Cure:** `Phenylbutazone x2 -> Bandage x1`  
+* **Children:** Swelling, Inflammation  
+***
+### Inflammation
+* **Cause(s):** Result of other injuries
+* **Rideable:** Yes  
+* **Rideable after healing:** Yes  
+* **Cure:** `Anti-inflammatories x2 -> Phenylbutazone x1`  
+* **Children:**  
+***
+### Lameness
+* **Cause(s):** General  
+* **Rideable:** No  
+* **Rideable after healing:** Yes  
+* **Cure:** `Phenylbutazone x2 -> Banamine x2`  
+* **Children:**  
+***
+### Bruised Bones
+* **Cause(s):** Riding  
+* **Rideable:** No  
+* **Rideable after healing:** Yes  
+* **Cure:**  
+* **Children:**  
+***
+### Sore Muscles
+* **Cause(s):** Riding  
+* **Rideable:** No  
+* **Rideable after healing:** Yes  
+* **Cure:**  
+* **Children:**  
+***
+### Stone Bruise
+* **Cause(s):** Riding  
+* **Rideable:** Yes  
+* **Rideable after healing:** Yes  
+* **Cure:** `Anti-inflammatories x1 -> Phenylbutazone x2` 
+* **Children:**  
+***
+### Broken Tooth
+* **Cause(s):** Eating  
+* **Rideable:** Yes  
+* **Rideable after healing:** Yes  
+* **Cure:** `Pliers x1 -> Rasp x1` 
+* **Children:**  
+***
+### Cavity
+* **Cause(s):** Eating  
+* **Rideable:** Yes  
+* **Rideable after healing:** Yes  
+* **Cure:** `Filler x1 -> Rasp x1` 
+* **Children:**  
+***
+### Swollen Gum
+* **Cause(s):** Eating  
+* **Rideable:** Yes  
+* **Rideable after healing:** Yes  
+* **Cure:** `Antibiotics x1` 
+* **Children:**  
+***
 
 ## Vaccines
