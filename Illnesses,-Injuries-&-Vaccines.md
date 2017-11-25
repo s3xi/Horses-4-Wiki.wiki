@@ -1,5 +1,5 @@
 ## Illnesses
-### Abscess
+#### Abscess
 * **Cause(s):** Poor living condition  
 * **Deadly:** No  
 * **Contagious:** No  
@@ -8,7 +8,7 @@
 * **Side Effect(s):**  
 * **Children:**  
 ***
-### Acute Colic
+#### Acute Colic
 * **Cause(s):** General  
 * **Deadly:** No  
 * **Contagious:** No  
@@ -17,7 +17,7 @@
 * **Side Effect(s):** Depression, Loss of appetite  
 * **Children:** Laminitis  
 ***
-### Bastard Strangles
+#### Bastard Strangles
 * **Cause(s):** General  
 * **Deadly:** Yes  
 * **Contagious:** Yes  
@@ -26,7 +26,7 @@
 * **Side Effect(s):**  
 * **Children:** Abscess  
 ***
-### Botfly Infection
+#### Botfly Infection
 * **Cause(s):** General  
 * **Deadly:** No  
 * **Contagious:** Yes  
@@ -35,7 +35,7 @@
 * **Side Effect(s):**  
 * **Children:** Acute Colic, Impaction Colic, Gastric Ulcers  
 ***
-### Curb (Hock Swelling)
+#### Curb (Hock Swelling)
 * **Cause(s):** General  
 * **Deadly:** No  
 * **Contagious:** No  
@@ -44,7 +44,7 @@
 * **Side Effect(s):**  
 * **Children:**  
 ***
-### Cushings Disease
+#### Cushings Disease
 * **Cause(s):** General  
 * **Deadly:** No  
 * **Contagious:** No  
@@ -53,7 +53,7 @@
 * **Side Effect(s):**  
 * **Children:**  
 ***
-### Equine Anemia
+#### Equine Anemia
 * **Cause(s):** General  
 * **Deadly:** No  
 * **Contagious:** No  
@@ -62,7 +62,7 @@
 * **Side Effect(s):** Depression 
 * **Children:**  
 ***
-### Equine Dwarfism
+#### Equine Dwarfism
 * **Cause(s):** Birth Defect  
 * **Deadly:** No  
 * **Contagious:** No  
@@ -71,7 +71,7 @@
 * **Side Effect(s):** Depression, Dwarfism  
 * **Children:**  
 ***
-### Equine Herpes Virus
+#### Equine Herpes Virus
 * **Cause(s):** Sexually Transmitted  
 * **Deadly:** No  
 * **Contagious:** No  
@@ -80,7 +80,7 @@
 * **Side Effect(s):** Depression  
 * **Children:**  
 ***
-### Equine Infectious Anemia
+#### Equine Infectious Anemia
 * **Cause(s):** General  
 * **Deadly:** Yes  
 * **Contagious:** Yes  
@@ -89,7 +89,7 @@
 * **Side Effect(s):**  
 * **Children:**  
 ***
-### Equine Influenza
+#### Equine Influenza
 * **Cause(s):** General  
 * **Deadly:** No  
 * **Contagious:** Yes  
@@ -98,7 +98,7 @@
 * **Side Effect(s):** Depression  
 * **Children:**  
 ***
-### Gastric Ulcers
+#### Gastric Ulcers
 * **Cause(s):** Starvation  
 * **Deadly:** No  
 * **Contagious:** No  
@@ -107,7 +107,7 @@
 * **Side Effect(s):** Loss of appetite  
 * **Children:**  
 ***
-### Hepatitis (Liver Inflammation)
+#### Hepatitis (Liver Inflammation)
 * **Cause(s):** General  
 * **Deadly:** No  
 * **Contagious:** No  
@@ -116,7 +116,7 @@
 * **Side Effect(s):** Depression, Loss of appetite  
 * **Children:** Acute Colic, Impaction Colic  
 ***
-### Impaction Colic
+#### Impaction Colic
 * **Cause(s):** Dehydration, General  
 * **Deadly:** No  
 * **Contagious:** No  
@@ -125,7 +125,7 @@
 * **Side Effect(s):** Depression, Loss of appetite  
 * **Children:** Laminitis  
 ***
-### Laminitis
+#### Laminitis
 * **Cause(s):** General  
 * **Deadly:** No  
 * **Contagious:** No  
@@ -134,7 +134,7 @@
 * **Side Effect(s):**  
 * **Children:**  
 ***
-### Lavender Foal Syndrome
+#### Lavender Foal Syndrome
 * **Cause(s):** Birth Defect (Arabians)  
 * **Deadly:** Yes  
 * **Contagious:** No  
@@ -143,7 +143,7 @@
 * **Side Effect(s):** Depression  
 * **Children:**  
 ***
-### Lethal White Syndrome
+#### Lethal White Syndrome
 * **Cause(s):** Birth Defect  
 * **Deadly:** Yes  
 * **Contagious:** No  
@@ -152,7 +152,7 @@
 * **Side Effect(s):**  
 * **Children:** Acute Colic, Impaction Colic  
 ***
-### Mud Fever
+#### Mud Fever
 * **Cause(s):** Poor living condition  
 * **Deadly:** No  
 * **Contagious:** No  
@@ -161,7 +161,7 @@
 * **Side Effect(s):** Depression, Loss of appetite  
 * **Children:**  
 ***
-### Navicular Disease
+#### Navicular Disease
 * **Cause(s):** General  
 * **Deadly:** No  
 * **Contagious:** No  
@@ -170,7 +170,7 @@
 * **Side Effect(s):**  
 * **Children:**  
 ***
-### Nephritis (Kidney Inflammation)
+#### Nephritis (Kidney Inflammation)
 * **Cause(s):** General  
 * **Deadly:** No  
 * **Contagious:** No  
@@ -179,7 +179,7 @@
 * **Side Effect(s):** Depression, Constipation  
 * **Children:**  
 ***
-### Potomac Horse Fever
+#### Potomac Horse Fever
 * **Cause(s):** General, Too hot  
 * **Deadly:** Yes  
 * **Contagious:** No  
@@ -188,7 +188,7 @@
 * **Side Effect(s):** Depression  
 * **Children:**  
 ***
-### Strangles
+#### Strangles
 * **Cause(s):** General  
 * **Deadly:** No  
 * **Contagious:** Yes  
@@ -197,7 +197,7 @@
 * **Side Effect(s):**  
 * **Children:** Abscess, Bastard Strangles  
 ***
-### Sweet Itch
+#### Sweet Itch
 * **Cause(s):** Too hot  
 * **Deadly:** No  
 * **Contagious:** No  
@@ -206,7 +206,7 @@
 * **Side Effect(s):**  
 * **Children:**  
 ***
-### Tetanus
+#### Tetanus
 * **Cause(s):** Poor living condition  
 * **Deadly:** Yes  
 * **Contagious:** No  
@@ -215,7 +215,7 @@
 * **Side Effect(s):**  
 * **Children:**  
 ***
-### Thrush
+#### Thrush
 * **Cause(s):** Poor living condition  
 * **Deadly:** No  
 * **Contagious:** No  
@@ -224,7 +224,7 @@
 * **Side Effect(s):** Loss of appetite  
 * **Children:**  
 ***
-### West Nile Virus
+#### West Nile Virus
 * **Cause(s):** Too hot  
 * **Deadly:** Yes  
 * **Contagious:** No  
@@ -233,7 +233,7 @@
 * **Side Effect(s):** Depression  
 * **Children:**  
 ***
-### Worms
+#### Worms
 * **Cause(s):** General  
 * **Deadly:** No  
 * **Contagious:** No  
@@ -243,124 +243,148 @@
 * **Children:**  
 
 ## Injuries
-### Cut
-* **Cause(s):** General  
-* **Rideable:** Yes  
-* **Rideable after healing:** Yes  
-* **Cure:** `Bandage x4`  
-* **Children:**  
-***
-### Wound
-* **Cause(s):** General  
-* **Rideable:** Yes  
-* **Rideable after healing:** Yes  
-* **Cure:** `Bandage x4`  
-* **Children:**  
-***
-### General Fracture
-* **Cause(s):** General  
-* **Rideable:** No  
-* **Rideable after healing:** Yes  
-* **Cure:** `Scalpel x2 -> Bandage x3`  
-* **Children:** Swelling, Inflammation  
-***
-### Soft Tissue Injury
-* **Cause(s):** Riding  
-* **Rideable:** No  
-* **Rideable after healing:** Yes  
-* **Cure:** `Bandage x3`  
-* **Children:** Swelling, Inflammation  
-***
-### Swelling
-* **Cause(s):** Result of other injuries  
-* **Rideable:** Yes  
-* **Rideable after healing:** Yes  
-* **Cure:**  
-* **Children:**  
-***
-### Sore Shins
-* **Cause(s):** Riding  
-* **Rideable:** No  
-* **Rideable after healing:** Yes  
-* **Cure:** `Banamine x2 -> Phenylbutazone x2`  
-* **Children:**  
-***
-### Bone Chip
+#### Bone Chip
 * **Cause(s):** General  
 * **Rideable:** No  
 * **Rideable after healing:** Yes  
 * **Cure:** `Bandage x3`  
 * **Children:** Swelling, Inflammation  
 ***
-### Quarter Crack
-* **Cause(s):** General  
-* **Rideable:** No  
-* **Rideable after healing:** Yes  
-* **Cure:** `Bandage x3`  
-* **Children:**  
-***
-### Torn Tendon
-* **Cause(s):** Riding  
-* **Rideable:** No  
-* **Rideable after healing:** Yes  
-* **Cure:** `Phenylbutazone x2 -> Bandage x1`  
-* **Children:** Swelling, Inflammation  
-***
-### Inflammation
-* **Cause(s):** Result of other injuries
-* **Rideable:** Yes  
-* **Rideable after healing:** Yes  
-* **Cure:** `Anti-inflammatories x2 -> Phenylbutazone x1`  
-* **Children:**  
-***
-### Lameness
-* **Cause(s):** General  
-* **Rideable:** No  
-* **Rideable after healing:** Yes  
-* **Cure:** `Phenylbutazone x2 -> Banamine x2`  
-* **Children:**  
-***
-### Bruised Bones
-* **Cause(s):** Riding  
-* **Rideable:** No  
-* **Rideable after healing:** Yes  
-* **Cure:**  
-* **Children:**  
-***
-### Sore Muscles
-* **Cause(s):** Riding  
-* **Rideable:** No  
-* **Rideable after healing:** Yes  
-* **Cure:**  
-* **Children:**  
-***
-### Stone Bruise
-* **Cause(s):** Riding  
-* **Rideable:** Yes  
-* **Rideable after healing:** Yes  
-* **Cure:** `Anti-inflammatories x1 -> Phenylbutazone x2` 
-* **Children:**  
-***
-### Broken Tooth
+#### Broken Tooth
 * **Cause(s):** Eating  
 * **Rideable:** Yes  
 * **Rideable after healing:** Yes  
 * **Cure:** `Pliers x1 -> Rasp x1` 
 * **Children:**  
 ***
-### Cavity
+#### Bruised Bones
+* **Cause(s):** Riding  
+* **Rideable:** No  
+* **Rideable after healing:** Yes  
+* **Cure:**  
+* **Children:**  
+***
+#### Cavity
 * **Cause(s):** Eating  
 * **Rideable:** Yes  
 * **Rideable after healing:** Yes  
 * **Cure:** `Filler x1 -> Rasp x1` 
 * **Children:**  
 ***
-### Swollen Gum
+#### Cut
+* **Cause(s):** General  
+* **Rideable:** Yes  
+* **Rideable after healing:** Yes  
+* **Cure:** `Bandage x4`  
+* **Children:**  
+***
+#### General Fracture
+* **Cause(s):** General  
+* **Rideable:** No  
+* **Rideable after healing:** Yes  
+* **Cure:** `Scalpel x2 -> Bandage x3`  
+* **Children:** Swelling, Inflammation  
+***
+#### Inflammation
+* **Cause(s):** Result of other injuries
+* **Rideable:** Yes  
+* **Rideable after healing:** Yes  
+* **Cure:** `Anti-inflammatories x2 -> Phenylbutazone x1`  
+* **Children:**  
+***
+#### Lameness
+* **Cause(s):** General  
+* **Rideable:** No  
+* **Rideable after healing:** Yes  
+* **Cure:** `Phenylbutazone x2 -> Banamine x2`  
+* **Children:**  
+***
+#### Quarter Crack
+* **Cause(s):** General  
+* **Rideable:** No  
+* **Rideable after healing:** Yes  
+* **Cure:** `Bandage x3`  
+* **Children:**  
+***
+#### Soft Tissue Injury
+* **Cause(s):** Riding  
+* **Rideable:** No  
+* **Rideable after healing:** Yes  
+* **Cure:** `Bandage x3`  
+* **Children:** Swelling, Inflammation  
+***
+#### Sore Muscles
+* **Cause(s):** Riding  
+* **Rideable:** No  
+* **Rideable after healing:** Yes  
+* **Cure:**  
+* **Children:**  
+***
+#### Sore Shins
+* **Cause(s):** Riding  
+* **Rideable:** No  
+* **Rideable after healing:** Yes  
+* **Cure:** `Banamine x2 -> Phenylbutazone x2`  
+* **Children:**  
+***
+#### Stone Bruise
+* **Cause(s):** Riding  
+* **Rideable:** Yes  
+* **Rideable after healing:** Yes  
+* **Cure:** `Anti-inflammatories x1 -> Phenylbutazone x2` 
+* **Children:**  
+***
+#### Swelling
+* **Cause(s):** Result of other injuries  
+* **Rideable:** Yes  
+* **Rideable after healing:** Yes  
+* **Cure:**  
+* **Children:**  
+***
+#### Swollen Gum
 * **Cause(s):** Eating  
 * **Rideable:** Yes  
 * **Rideable after healing:** Yes  
 * **Cure:** `Antibiotics x1` 
 * **Children:**  
 ***
+#### Torn Tendon
+* **Cause(s):** Riding  
+* **Rideable:** No  
+* **Rideable after healing:** Yes  
+* **Cure:** `Phenylbutazone x2 -> Bandage x1`  
+* **Children:** Swelling, Inflammation  
+***
+#### Wound
+* **Cause(s):** General  
+* **Rideable:** Yes  
+* **Rideable after healing:** Yes  
+* **Cure:** `Bandage x4`  
+* **Children:**  
+***
 
 ## Vaccines
+#### Equine Herpes Virus
+* **Vaccines:** Equine Herpes Virus
+* **Application:** `Equine Herpes Virus Vaccine x1`
+***
+#### Equine Influenza
+* **Vaccines:** Equine Influenza
+* **Application:** `Equine Influenza Vaccine x1`
+***
+#### Strangles
+* **Vaccines:** Strangles
+* **Application:** `Strangles Vaccine x1`
+***
+#### Tetanus
+* **Vaccines:** Tetanus
+* **Application:** `Tetanus Vaccine x1`
+***
+#### West Nile Virus
+* **Vaccines:** West Nile Virus
+* **Application:** `West Nile Virus Vaccine x1`
+***
+#### Worms
+* **Vaccines:** Worms
+* **Application:** `Dewormer x1`
+***
