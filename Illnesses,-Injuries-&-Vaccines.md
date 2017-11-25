@@ -3,7 +3,7 @@
 |Illness|Attribute|Value|
 |---|-------|-------|
 ||||
-|**Abscess**|Cause(s)|Poor living condition|
+|**[[Abscess\|illness#abscess]]**|Cause(s)|Poor living condition|
 ||Deadly|No|
 ||Contagious|No|
 ||Terminal|No|
