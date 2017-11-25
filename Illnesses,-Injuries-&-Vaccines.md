@@ -18,6 +18,22 @@
 ||Cure|`Banamine x2`|
 ||Side Effect(s)|Depression, Loss of appetite|
 ||Children|Laminitis|
+||||
+|**Bastard Strangles**|Cause(s)|General|
+||Deadly|Yes|
+||Contagious|Yes|
+||Terminal|Yes|
+||Cure||
+||Side Effect(s)||
+||Children|Abscess|
+||||
+|**Botfly Infection**|Cause(s)|General|
+||Deadly|No|
+||Contagious|Yes|
+||Terminal|No|
+||Cure|`Bot Knife x1`|
+||Side Effect(s)||
+||Children|Acute Colic, Impaction Colic, Gastric Ulcers|
 
 ## Injuries
 
