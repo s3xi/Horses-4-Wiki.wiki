@@ -1,6 +1,6 @@
 ## Illnesses
 
-|Illness|Cause(es)|Deadly|X|Terminal|Cure|Side Effect(s)|Children|
+|Illness|Cause(es)|Deadly|Contagious|Terminal|Cure|Side Effect(s)|Children|
 |-------|---------|------|----------|--------|----|--------------|--------|
 |Abscess|Poor living condition|No|No|No|`Antibiotics x1 -> Anti-inflammatories x1`|||
 |Acute Colic|General|No|No|No|`Banamine x2`|Depression, Loss of appetite|Laminitis|
