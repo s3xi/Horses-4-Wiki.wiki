@@ -301,11 +301,11 @@ Teleports your horse to you, or you to your selected horse. Can also teleport al
 
 ## Transfer
 #### Description
-Transfer your selected horse to a player. Accept or deny any pending transfers you have.
+Sends a transfer request to transfer your selected horse to another player
 #### Usage
-`/horses transfer <u:player|accept|deny|cancel|list> [id|page]`
+`/horses transfer <u:player|accept|decline|cancel>`
 #### Arguments
-* `<u:player|accept|deny|cancel|list>` _Transfer the horse you have selected to a player, accept/deny any transfer requests players have offered you, view transfer requests or cancel transfer requests you have offered other players._
+* `<u:player|accept|decline|cancel>` _Transfer the horse you have selected to a player, accept or decline a request or cancel a request._
 
 ## Version
 #### Description
