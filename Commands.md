@@ -124,10 +124,10 @@ Sends the horse you have selected home. Can also send all of your horses home. I
 #### Description
 Set or remove your horses group or prefix. Once a prefix has been set, it cannot be removed/changed.
 #### Usage
-`/horses identifier <group|prefix> <set|remove> [value]`
+`/horses identifier <set|remove> <group|prefix> [value]`
 #### Arguments
-* `<group|prefix>` _Specify whether you want to modify the `group` or `prefix`._
 * `<set|remove>` _Specify whether you want to `set`/`remove` the value._
+* `<group|prefix>` _Specify whether you want to modify the `group` or `prefix`._
 * `[value]` _The value you want to set the `group`/`prefix` to._
 
 ## Info
