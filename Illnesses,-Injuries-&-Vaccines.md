@@ -93,7 +93,7 @@
 * **Cause(s):** General  
 * **Deadly:** No  
 * **Contagious:** Yes  
-* **Terminal:** Yes  
+* **Terminal:** No  
 * **Cure:**  
 * **Side Effect(s):** Depression  
 * **Children:**  
