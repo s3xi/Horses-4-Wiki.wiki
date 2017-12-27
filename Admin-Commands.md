@@ -68,3 +68,4 @@ Modifies several aspects of the horse you have selected.
    * `complicated, miscarriage, now, stillborn, twins`
 * `tier` _`get`/`set` the tier of the horse._
    * This only applies to horses that have the `original` tag. 
+* `unrideable` _`get/set` changes whether the horse is rideable or not._  
