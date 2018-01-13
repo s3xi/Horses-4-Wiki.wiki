@@ -10,7 +10,7 @@
 ***
 #### Acute Colic
 * **Cause(s):** General  
-* **Deadly:** No  
+* **Deadly:** Yes  
 * **Contagious:** No  
 * **Terminal:** No  
 * **Cure:** `Banamine x2`  
@@ -118,7 +118,7 @@
 ***
 #### Impaction Colic
 * **Cause(s):** Dehydration, General  
-* **Deadly:** No  
+* **Deadly:** Yes  
 * **Contagious:** No  
 * **Terminal:** No  
 * **Cure:** `Banamine x2`  
