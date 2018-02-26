@@ -237,9 +237,17 @@ Displays information about a player. Don't specify a player to view information 
 #### Modifiers
 * `experience` _Changes the experience of the player._
 * `group` _Changes the LevelTier (Group) of the player._
+* `showname` _Changes/sets the ShowName of the player._
 #### Values
 * `group`
    * Default values: `newcomer, stablehand, trainee, advanced, master, champion, instructor, elite`
+* `showname`
+   * Default values:
+       * `default` _Generates a normal style name.
+       * `harrypotter` _Generates a Harry Potter style name.
+       * `sso` _Generates an SSO-esque style name.
+       * `female` _Sets the name gender as female._
+       * `male` _Sets the name gender as male._
 
 ## Register
 #### Description
