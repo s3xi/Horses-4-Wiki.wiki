@@ -242,12 +242,11 @@ Displays information about a player. Don't specify a player to view information 
 * `group`
    * Default values: `newcomer, stablehand, trainee, advanced, master, champion, instructor, elite`
 * `showname`
-   * Default values:
-       * `default` _Generates a normal style name.
-       * `harrypotter` _Generates a Harry Potter style name.
-       * `sso` _Generates an SSO-esque style name.
-       * `female` _Sets the name gender as female._
-       * `male` _Sets the name gender as male._
+   * `default` _Generates a normal style name.
+   * `harrypotter` _Generates a Harry Potter style name.
+   * `sso` _Generates an SSO-esque style name.
+   * `female` _Sets the name gender as female._
+   * `male` _Sets the name gender as male._
 
 ## Register
 #### Description
